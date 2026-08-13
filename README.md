@@ -1,6 +1,8 @@
+
+
 # Secrets for apps deployed into K8S
 
-This repo is set of examples and prototypes for secrets management
+This repo is a set of examples and prototypes for secrets management
 
 ## Requirements
 
